@@ -57,6 +57,8 @@ Start with a question that a real reader needs answered. Supply relevant facts, 
 
 [Shahid Malik](https://shahidmalik.io/) is an AI-first Odoo consultant and developer. His work at [Mediod Consulting](https://mediodconsulting.com/) focuses on ERP implementation, integrations and business automation. This plugin applies the same preference for concrete, useful explanations to editorial work.
 
+## Use Cases
+Currently, this skill is used to write value added content for [Tabeer.ai](https://tabeer.ai/) and [PressThread](https://pressthread.com/)
 ## Source and limitations
 
 Inspired by Wikipedia's community-maintained editorial guidance, linked above. This is an independent plugin, not an official Wikipedia or Anthropic product. Installation has not been tested in a live Claude Code session. Contributions and feedback are welcome once the repository is published.

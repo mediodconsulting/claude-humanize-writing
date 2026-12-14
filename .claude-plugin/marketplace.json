@@ -1,0 +1,13 @@
+{
+  "name": "mediod-writing",
+  "owner": {
+    "name": "Mediod Consulting"
+  },
+  "plugins": [
+    {
+      "name": "editorial-writing",
+      "source": "./plugins/editorial-writing",
+      "description": "Editorial writing skills"
+    }
+  ]
+}
